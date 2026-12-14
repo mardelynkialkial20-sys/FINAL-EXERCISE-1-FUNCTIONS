@@ -15,7 +15,7 @@ return 0;
 
 void tryToDouble(int num){
   num = num * 2;
-printf("Inside tryToDouble, doubled value = 5d\n", num);
+printf("Inside tryToDouble, doubled value = %d\n", num);
 }
 
 
