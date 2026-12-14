@@ -6,13 +6,13 @@ void categorizeBMI(float bmi);
 int main() {
     float weight, height, bmi;
 
-printf("Enter waight(kg): ");
+printf("Enter weight(kg): ");
 scanf("%f", &weight);
 
 printf("Enter height(M): ");
 scanf("%f", &height);
 
-bmi = categorizeBMI(weight, height);
+bmi = calculateBMI(weight, height);
 printf("BMI: %.2f\n", bmi);
 
 categorizeBMI(bmi);
@@ -21,7 +21,7 @@ return 0;
 }
 float calculateBMI(float weightKg, float heightM){
  
-     return weight / (height * height);
+     return weightKg / (heightM * heightM);
 } 
 void categorizeBMI(float bmi) {
     if (bmi >= 30.0) {
@@ -36,8 +36,6 @@ void categorizeBMI(float bmi) {
 else {
        printf("Category: Underweight");
 }
-return 0;
-
 }
 
 
